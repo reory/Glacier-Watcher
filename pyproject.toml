@@ -1,0 +1,30 @@
+[project]
+name = "glacier-watcher"
+version = "0.1.0"
+description = "Real-time glacier hazard monitoring and early warning system built with Reflex and Python."
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    "python-dotenv==1.2.2",
+    "reflex==0.9.9",
+]
+
+[dependency-groups]
+dev = [
+    "ruff==0.16.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "hypothesis>=6.170.17",
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+
+addopts = [
+    "--strict-markers",
+    "--tb=short",
+    "--cov=.",
+    "--cov-report=term-missing",
+]

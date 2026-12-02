@@ -1,0 +1,16 @@
+*.py[cod]
+.web
+*.db
+*.xml
+assets/external/
+.states
+.pytest_cache/
+__pycache__/
+.ruff_cache/
+.hypothesis/
+.venv/
+venv/
+reflex.lock/
+.coverage
+project_notes.txt
+

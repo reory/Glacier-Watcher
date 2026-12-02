@@ -47,7 +47,7 @@ Glacial lake outburst floods and ice-detachment landslides occur with minimal no
     <summary>click here</summary>
 
 Dashboard of Glacier Watcher Alert System
-![UI of GlacierWatcher Dashboard](screenshots/Glacier_watcher.png)
+![UI of GlacierWatcher Dashboard](screenshots/glacier_watcher.png)
 
 - **Active Stream Controls:** The top control button shows "Stop Stream", indicating the live data telemetry loop is currently running.
 
