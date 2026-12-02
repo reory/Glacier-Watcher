@@ -1,7 +1,7 @@
 # Glacier Watcher 🏔️⚡⏱️
 
-![Last Commit](https://img.shields.io/github/last-commit/reory/glacier_watcher?cacheSeconds=60)
-![Repo Size](https://img.shields.io/github/repo-size/reory/glacier_watcher?cacheSeconds=60)
+![Last Commit](https://img.shields.io/github/last-commit/reory/Glacier-Watcher?cacheSeconds=60)
+![Repo Size](https://img.shields.io/github/repo-size/reory/Glacier-Watcher?cacheSeconds=60)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
